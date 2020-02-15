@@ -27,7 +27,7 @@ conda info -e
 
 You should now see the single installed `conda` environment listed as required `bttvaistats2020`. 
 
-To **activate** the conda environments simply use conda as usual i.e. `source activate bttvaistats2020`
+To **activate** the conda environments simply use conda as usual i.e. `conda activate bttvaistats2020`
 
 ### Quick info on each of the conda environments
 
