@@ -6,3 +6,4 @@ The paper can be found here and is co-authored by
   - Heejong Bong (HB)
   - Wanshan Li (WL)
   - Shamindra Shrotriya (SS)
+  - Alessandro Rinaldo (AR)
