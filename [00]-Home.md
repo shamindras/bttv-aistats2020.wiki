@@ -1,6 +1,7 @@
-Welcome to the bradley-terry-convexopt wiki! 
-This repo stores the notes/ experiments and paper for
-the paper titled _Efficient Estimation of Distribution-free dynamics in the Bradley-Terry Model_
+Welcome to the bttv-aistats2020 wiki! 
+This repo stores the notes/ experiments and paper for the following paper:
+
+Bong, Heejong and Li, Wanshan and Shrotriya, Shamindra and Rinaldo, Alessandro. _"Nonparametric Estimation in the Dynamic Bradley-Terry Model"_ The 23rd International Conference on Artificial Intelligence and Statistics. 2020.
 
 The paper can be found here and is co-authored by
   - Heejong Bong (HB)
